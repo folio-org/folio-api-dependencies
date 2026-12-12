@@ -867,6 +867,10 @@
       {
         "id": "locale",
         "version": "1.0"
+      },
+      {
+        "id": "bulk-renewal-job-storage",
+        "version": "1.0"
       }
     ],
     "optional": [
