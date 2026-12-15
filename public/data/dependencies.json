@@ -6277,6 +6277,10 @@
         "version": "2.0"
       },
       {
+        "id": "email.settings",
+        "version": "1.0"
+      },
+      {
         "id": "configuration",
         "version": "2.0"
       },
@@ -6307,6 +6311,10 @@
       {
         "id": "organizations-storage.settings",
         "version": "1.1"
+      },
+      {
+        "id": "template-engine",
+        "version": "2.3"
       },
       {
         "id": "tags",
