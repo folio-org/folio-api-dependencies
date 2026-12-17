@@ -4592,7 +4592,7 @@
       },
       {
         "id": "circulation-logs",
-        "version": "1.3"
+        "version": "1.4"
       },
       {
         "id": "audit-config",
