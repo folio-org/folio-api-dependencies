@@ -1458,10 +1458,6 @@
     "requires": [
       {
         "id": "eholdings",
-        "version": "4.0"
-      },
-      {
-        "id": "eholdings",
         "version": "5.0"
       },
       {
