@@ -810,7 +810,7 @@
       },
       {
         "id": "automated-patron-blocks",
-        "version": "0.1"
+        "version": "0.2"
       },
       {
         "id": "notes",
@@ -11574,7 +11574,7 @@
     "provides": [
       {
         "id": "specification-storage",
-        "version": "1.0"
+        "version": "1.1"
       },
       {
         "id": "_tenant",
