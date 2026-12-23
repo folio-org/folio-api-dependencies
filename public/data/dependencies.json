@@ -10492,6 +10492,10 @@
         "version": "1.0"
       },
       {
+        "id": "notes",
+        "version": "4.0"
+      },
+      {
         "id": "oa",
         "version": "2.3"
       },
